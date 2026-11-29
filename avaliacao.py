@@ -370,7 +370,6 @@ def escrever_resumo(caminho, modelo, simular, m_v1, m_v2, erros_v2, m_cen):
 # ---------------------------------------------------------------------------
 def main():
     parser = argparse.ArgumentParser(description="Avaliação do AproveitAI")
-    parser.add_argument("--app", default=str(PASTA / "app.py"), help="caminho do app.py")
     parser.add_argument("--modelo", help="sobrescreve o modelo lido do app.py")
     parser.add_argument("--pausa", type=float, default=4.0, help="segundos entre chamadas (padrão 4)")
     parser.add_argument("--so-filtro", action="store_true", help="roda só a parte 1")
@@ -378,7 +377,7 @@ def main():
     parser.add_argument("--simular", action="store_true", help="testa o script sem chamar a API")
     args = parser.parse_args()
 
-    config = ler_config_do_app(Path(args.app))
+    config = ler_config_do_app(PASTA / "app.py")
     modelo = args.modelo or config.get("modelo", "gemini-3.5-flash-lite")
     pausa = 0 if args.simular else args.pausa
     filtro, principal, juiz = criar_modelos(modelo, args.simular)
