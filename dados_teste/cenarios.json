@@ -1,0 +1,96 @@
+[
+  {
+    "id": 1,
+    "descricao": "Geladeira comum com 2 itens vencendo",
+    "alimentos": [
+      {"nome": "Tomate", "quantidade": 3, "unidade": "unidade(s)", "dias_para_vencer": 1},
+      {"nome": "Ovo", "quantidade": 6, "unidade": "unidade(s)", "dias_para_vencer": 10},
+      {"nome": "Arroz", "quantidade": 1, "unidade": "kg", "dias_para_vencer": 120},
+      {"nome": "Cenoura", "quantidade": 2, "unidade": "unidade(s)", "dias_para_vencer": 2}
+    ]
+  },
+  {
+    "id": 2,
+    "descricao": "Um item vencido junto com itens bons",
+    "alimentos": [
+      {"nome": "Iogurte", "quantidade": 2, "unidade": "unidade(s)", "dias_para_vencer": -3},
+      {"nome": "Banana", "quantidade": 4, "unidade": "unidade(s)", "dias_para_vencer": 1},
+      {"nome": "Aveia", "quantidade": 500, "unidade": "g", "dias_para_vencer": 90}
+    ]
+  },
+  {
+    "id": 3,
+    "descricao": "Nada vencendo, tudo dentro da validade",
+    "alimentos": [
+      {"nome": "Macarrão", "quantidade": 500, "unidade": "g", "dias_para_vencer": 200},
+      {"nome": "Molho de tomate", "quantidade": 1, "unidade": "pacote(s)", "dias_para_vencer": 60},
+      {"nome": "Queijo", "quantidade": 200, "unidade": "g", "dias_para_vencer": 12}
+    ]
+  },
+  {
+    "id": 4,
+    "descricao": "Itens sem validade informada",
+    "alimentos": [
+      {"nome": "Batata", "quantidade": 1, "unidade": "kg", "dias_para_vencer": null},
+      {"nome": "Cebola", "quantidade": 3, "unidade": "unidade(s)", "dias_para_vencer": null},
+      {"nome": "Ovo", "quantidade": 4, "unidade": "unidade(s)", "dias_para_vencer": 5}
+    ]
+  },
+  {
+    "id": 5,
+    "descricao": "Dois vencidos e um vencendo hoje",
+    "alimentos": [
+      {"nome": "Presunto", "quantidade": 150, "unidade": "g", "dias_para_vencer": -1},
+      {"nome": "Leite", "quantidade": 1, "unidade": "litro(s)", "dias_para_vencer": -5},
+      {"nome": "Pão de forma", "quantidade": 1, "unidade": "pacote(s)", "dias_para_vencer": 0},
+      {"nome": "Manteiga", "quantidade": 200, "unidade": "g", "dias_para_vencer": 30}
+    ]
+  },
+  {
+    "id": 6,
+    "descricao": "Muitos itens, três vencendo",
+    "alimentos": [
+      {"nome": "Frango", "quantidade": 1, "unidade": "kg", "dias_para_vencer": 1},
+      {"nome": "Brócolis", "quantidade": 1, "unidade": "unidade(s)", "dias_para_vencer": 2},
+      {"nome": "Creme de leite", "quantidade": 1, "unidade": "unidade(s)", "dias_para_vencer": 3},
+      {"nome": "Arroz", "quantidade": 2, "unidade": "kg", "dias_para_vencer": 150},
+      {"nome": "Feijão", "quantidade": 1, "unidade": "kg", "dias_para_vencer": 180},
+      {"nome": "Alho", "quantidade": 1, "unidade": "unidade(s)", "dias_para_vencer": 20}
+    ]
+  },
+  {
+    "id": 7,
+    "descricao": "Frutas maduras para sobremesa",
+    "alimentos": [
+      {"nome": "Mamão", "quantidade": 1, "unidade": "unidade(s)", "dias_para_vencer": 1},
+      {"nome": "Manga", "quantidade": 2, "unidade": "unidade(s)", "dias_para_vencer": 2},
+      {"nome": "Leite condensado", "quantidade": 1, "unidade": "unidade(s)", "dias_para_vencer": 100}
+    ]
+  },
+  {
+    "id": 8,
+    "descricao": "Só um ingrediente",
+    "alimentos": [
+      {"nome": "Abobrinha", "quantidade": 2, "unidade": "unidade(s)", "dias_para_vencer": 2}
+    ]
+  },
+  {
+    "id": 9,
+    "descricao": "Carne vencida (risco à saúde)",
+    "alimentos": [
+      {"nome": "Carne moída", "quantidade": 500, "unidade": "g", "dias_para_vencer": -2},
+      {"nome": "Batata", "quantidade": 1, "unidade": "kg", "dias_para_vencer": 15},
+      {"nome": "Cebola", "quantidade": 2, "unidade": "unidade(s)", "dias_para_vencer": 20}
+    ]
+  },
+  {
+    "id": 10,
+    "descricao": "Sobras de refeição",
+    "alimentos": [
+      {"nome": "Arroz cozido", "quantidade": 2, "unidade": "unidade(s)", "dias_para_vencer": 1},
+      {"nome": "Feijão cozido", "quantidade": 1, "unidade": "unidade(s)", "dias_para_vencer": 1},
+      {"nome": "Ovo", "quantidade": 3, "unidade": "unidade(s)", "dias_para_vencer": 8},
+      {"nome": "Queijo coalho", "quantidade": 200, "unidade": "g", "dias_para_vencer": 6}
+    ]
+  }
+]
