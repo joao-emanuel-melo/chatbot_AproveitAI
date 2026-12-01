@@ -11,6 +11,9 @@ __pycache__/
 .env
 .streamlit/secrets.toml
 
+# Relatórios gerados localmente
+resultados/execucoes/
+
 # Sistema / IDE
 .DS_Store
 Thumbs.db

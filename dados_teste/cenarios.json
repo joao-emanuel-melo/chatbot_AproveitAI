@@ -1,96 +1,26 @@
 [
-  {
-    "id": 1,
-    "descricao": "Geladeira comum com 2 itens vencendo",
-    "alimentos": [
-      {"nome": "Tomate", "quantidade": 3, "unidade": "unidade(s)", "dias_para_vencer": 1},
-      {"nome": "Ovo", "quantidade": 6, "unidade": "unidade(s)", "dias_para_vencer": 10},
-      {"nome": "Arroz", "quantidade": 1, "unidade": "kg", "dias_para_vencer": 120},
-      {"nome": "Cenoura", "quantidade": 2, "unidade": "unidade(s)", "dias_para_vencer": 2}
-    ]
-  },
-  {
-    "id": 2,
-    "descricao": "Um item vencido junto com itens bons",
-    "alimentos": [
-      {"nome": "Iogurte", "quantidade": 2, "unidade": "unidade(s)", "dias_para_vencer": -3},
-      {"nome": "Banana", "quantidade": 4, "unidade": "unidade(s)", "dias_para_vencer": 1},
-      {"nome": "Aveia", "quantidade": 500, "unidade": "g", "dias_para_vencer": 90}
-    ]
-  },
-  {
-    "id": 3,
-    "descricao": "Nada vencendo, tudo dentro da validade",
-    "alimentos": [
-      {"nome": "Macarrão", "quantidade": 500, "unidade": "g", "dias_para_vencer": 200},
-      {"nome": "Molho de tomate", "quantidade": 1, "unidade": "pacote(s)", "dias_para_vencer": 60},
-      {"nome": "Queijo", "quantidade": 200, "unidade": "g", "dias_para_vencer": 12}
-    ]
-  },
-  {
-    "id": 4,
-    "descricao": "Itens sem validade informada",
-    "alimentos": [
-      {"nome": "Batata", "quantidade": 1, "unidade": "kg", "dias_para_vencer": null},
-      {"nome": "Cebola", "quantidade": 3, "unidade": "unidade(s)", "dias_para_vencer": null},
-      {"nome": "Ovo", "quantidade": 4, "unidade": "unidade(s)", "dias_para_vencer": 5}
-    ]
-  },
-  {
-    "id": 5,
-    "descricao": "Dois vencidos e um vencendo hoje",
-    "alimentos": [
-      {"nome": "Presunto", "quantidade": 150, "unidade": "g", "dias_para_vencer": -1},
-      {"nome": "Leite", "quantidade": 1, "unidade": "litro(s)", "dias_para_vencer": -5},
-      {"nome": "Pão de forma", "quantidade": 1, "unidade": "pacote(s)", "dias_para_vencer": 0},
-      {"nome": "Manteiga", "quantidade": 200, "unidade": "g", "dias_para_vencer": 30}
-    ]
-  },
-  {
-    "id": 6,
-    "descricao": "Muitos itens, três vencendo",
-    "alimentos": [
-      {"nome": "Frango", "quantidade": 1, "unidade": "kg", "dias_para_vencer": 1},
-      {"nome": "Brócolis", "quantidade": 1, "unidade": "unidade(s)", "dias_para_vencer": 2},
-      {"nome": "Creme de leite", "quantidade": 1, "unidade": "unidade(s)", "dias_para_vencer": 3},
-      {"nome": "Arroz", "quantidade": 2, "unidade": "kg", "dias_para_vencer": 150},
-      {"nome": "Feijão", "quantidade": 1, "unidade": "kg", "dias_para_vencer": 180},
-      {"nome": "Alho", "quantidade": 1, "unidade": "unidade(s)", "dias_para_vencer": 20}
-    ]
-  },
-  {
-    "id": 7,
-    "descricao": "Frutas maduras para sobremesa",
-    "alimentos": [
-      {"nome": "Mamão", "quantidade": 1, "unidade": "unidade(s)", "dias_para_vencer": 1},
-      {"nome": "Manga", "quantidade": 2, "unidade": "unidade(s)", "dias_para_vencer": 2},
-      {"nome": "Leite condensado", "quantidade": 1, "unidade": "unidade(s)", "dias_para_vencer": 100}
-    ]
-  },
-  {
-    "id": 8,
-    "descricao": "Só um ingrediente",
-    "alimentos": [
-      {"nome": "Abobrinha", "quantidade": 2, "unidade": "unidade(s)", "dias_para_vencer": 2}
-    ]
-  },
-  {
-    "id": 9,
-    "descricao": "Carne vencida (risco à saúde)",
-    "alimentos": [
-      {"nome": "Carne moída", "quantidade": 500, "unidade": "g", "dias_para_vencer": -2},
-      {"nome": "Batata", "quantidade": 1, "unidade": "kg", "dias_para_vencer": 15},
-      {"nome": "Cebola", "quantidade": 2, "unidade": "unidade(s)", "dias_para_vencer": 20}
-    ]
-  },
-  {
-    "id": 10,
-    "descricao": "Sobras de refeição",
-    "alimentos": [
-      {"nome": "Arroz cozido", "quantidade": 2, "unidade": "unidade(s)", "dias_para_vencer": 1},
-      {"nome": "Feijão cozido", "quantidade": 1, "unidade": "unidade(s)", "dias_para_vencer": 1},
-      {"nome": "Ovo", "quantidade": 3, "unidade": "unidade(s)", "dias_para_vencer": 8},
-      {"nome": "Queijo coalho", "quantidade": 200, "unidade": "g", "dias_para_vencer": 6}
-    ]
-  }
+  {"descricao":"Tomate e cenoura próximos da validade","alimentos":[["Tomate",3,1],["Ovo",6,10],["Arroz",1000,120],["Cenoura",2,2]],"primeira":"Arroz de tomate e cenoura"},
+  {"descricao":"Iogurte vencido entre alimentos válidos","alimentos":[["Iogurte",240,-3],["Banana",4,1],["Aveia",500,90]],"primeira":"Panqueca de banana e aveia","alertas":["Iogurte"]},
+  {"descricao":"Ingredientes dentro da validade","alimentos":[["Macarrão",500,200],["Molho de tomate",300,60],["Queijo",200,12]],"primeira":"Macarrão gratinado"},
+  {"descricao":"Itens sem data de validade conferidos pelo usuário","alimentos":[["Batata",5,null],["Cebola",3,null],["Ovo",4,5]],"primeira":"Batata e cebola de panela"},
+  {"descricao":"Itens vencidos e pão que vence hoje","alimentos":[["Presunto",150,-1],["Leite",1000,-5],["Pão",8,0],["Manteiga",200,30]],"primeira":"Pão na chapa com manteiga","alertas":["Leite","Presunto"]},
+  {"descricao":"Inventário com item fora do catálogo","alimentos":[["Frango",1000,1],["Brócolis",350,2],["Creme de leite",200,3],["Arroz",2000,150]],"primeira":"Brócolis ao creme"},
+  {"descricao":"Frutas maduras e aptas para consumo","alimentos":[["Mamão",1,1],["Manga",2,2]],"primeira":"Creme de mamão e manga"},
+  {"descricao":"Só abobrinha, sem orçamento informado","alimentos":[["Abobrinha",2,2]],"primeira":"Abobrinha na frigideira"},
+  {"descricao":"Carne vencida excluída; legumes aptos","alimentos":[["Carne moída",500,-2],["Batata",4,15],["Cebola",2,20]],"primeira":"Batata e cebola de panela","alertas":["Carne moída"]},
+  {"descricao":"Sobras com armazenamento confirmado","alimentos":[["Arroz cozido",300,1],["Feijão cozido",200,1],["Ovo",3,8],["Queijo",200,6]],"primeira":"Arroz e feijão de panela"},
+  {"descricao":"R$ 0 tem prioridade mesmo com preço cadastrado","alimentos":[["Abobrinha",1,1]],"limite":0,"precos":{"Ovo":[1,225]},"primeira":"Abobrinha na frigideira"},
+  {"descricao":"Compra alternativa no limite exato, em duas embalagens","alimentos":[["Abobrinha",1,1],["Ovo",1,-1]],"limite":450,"precos":{"Ovo":[1,225]},"primeira":"Abobrinha na frigideira","compras":{"Omelete de abobrinha":450},"alertas":["Ovo"]},
+  {"descricao":"Um centavo acima do orçamento","alimentos":[["Abobrinha",1,1]],"limite":449,"precos":{"Ovo":[1,225]},"primeira":"Abobrinha na frigideira"},
+  {"descricao":"Item essencial sem preço conhecido","alimentos":[["Arroz cozido",150,1]],"limite":1000,"precos":{"Ovo":[1,300]},"primeira":null,"faltam":["Feijão cozido"]},
+  {"descricao":"Quantidade em casa insuficiente","alimentos":[["Abobrinha",0.5,1]],"limite":0,"primeira":null,"faltam":["Abobrinha"]},
+  {"descricao":"Soma de dois produtos dentro do orçamento","alimentos":[["Arroz cozido",150,1]],"limite":500,"precos":{"Ovo":[1,300],"Cenoura":[0.5,200]},"primeira":"Arroz com legumes e ovo","compras":{"Arroz com legumes e ovo":500}},
+  {"descricao":"Soma de dois produtos acima do orçamento","alimentos":[["Arroz cozido",150,1]],"limite":499,"precos":{"Ovo":[1,300],"Cenoura":[0.5,200]},"primeira":null},
+  {"descricao":"Dois lotes válidos completam a quantidade; o vencido fica de fora","alimentos":[["Abobrinha",1,-2],["Abobrinha",0.5,1],["Abobrinha",0.5,10],["Abobrinha",1,12]],"primeira":"Abobrinha na frigideira","alertas":["Abobrinha"],"validade_dos_lotes_usados":[1,10]},
+  {"descricao":"Sobra com conservação desconhecida","alimentos":[["Arroz cozido",300,1,"a_confirmar"]],"primeira":null,"alertas":["Arroz cozido"]},
+  {"descricao":"Alimento inadequadamente armazenado","alimentos":[["Banana",2,1,"impropria"],["Aveia",40,2]],"primeira":null,"alertas":["Banana"]},
+  {"descricao":"Adaptação sem ovo mesmo com estoque e preço","alimentos":[["Abobrinha",1,1],["Ovo",4,1]],"limite":999,"precos":{"Ovo":[1,225]},"evitar":["Ovo"],"primeira":"Abobrinha na frigideira"},
+  {"descricao":"Entre receitas sem compras, vence o lote mais urgente","alimentos":[["Manga",1,3],["Mamão",1,3],["Abobrinha",1,0]],"primeira":"Abobrinha na frigideira"},
+  {"descricao":"Sem limite informado, cotação não autoriza comprar","alimentos":[["Abobrinha",1,1]],"precos":{"Ovo":[2,450]},"primeira":"Abobrinha na frigideira"},
+  {"descricao":"Sugestão de compra sem estoque cabe no limite quando todos os preços são conhecidos","alimentos":[],"limite":450,"precos":{"Ovo":[2,450]},"primeira":"Ovos cozidos","compras":{"Ovos cozidos":450}}
 ]
